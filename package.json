@@ -1,0 +1,11 @@
+{
+  "name": "netflixclone",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node start.js",
+    "dev": "node start.js",
+    "install:backend": "npm install --prefix backend",
+    "test": "npm --prefix backend test"
+  }
+}
